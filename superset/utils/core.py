@@ -40,6 +40,7 @@ from collections.abc import Collection, Iterable, Iterator, Sequence
 from contextlib import closing, contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timedelta
+from decimal import Decimal
 from email.mime.application import MIMEApplication
 from email.mime.image import MIMEImage
 from email.mime.multipart import MIMEMultipart
@@ -2115,6 +2116,12 @@ def _process_datetime_column(
     """Process a single datetime column with format detection."""
     if col.timestamp_format in EPOCH_FORMATS:
         dttm_series = df[col.col_label]
+        if not is_numeric_dtype(dttm_series):
+            # DECIMAL and NUMERIC columns arrive as Decimal objects in an
+            # object column, which pd.Timestamp cannot convert
+            non_null = dttm_series.dropna()
+            if not non_null.empty and all(isinstance(v, Decimal) for v in non_null):
+                dttm_series = pd.to_numeric(dttm_series)
         if is_numeric_dtype(dttm_series):
             # Column is formatted as a numeric value
             unit = col.timestamp_format.replace("epoch_", "")
