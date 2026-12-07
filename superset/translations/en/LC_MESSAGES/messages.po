@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 06:27+0000\n"
+"POT-Creation-Date: 2026-12-07 17:53+0000\n"
 "PO-Revision-Date: 2016-05-02 08:49-0700\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -354,6 +354,14 @@ msgid "%s (Unavailable)"
 msgstr ""
 
 #, python-format
+msgid "%s (already added)"
+msgstr ""
+
+#, python-format
+msgid "%s (archived)"
+msgstr ""
+
+#, python-format
 msgid "%s (copy from %s)"
 msgstr ""
 
@@ -464,6 +472,16 @@ msgstr[0] ""
 msgstr[1] ""
 
 #, python-format
+msgid ""
+"%s chart, dashboard or filter uses this semantic view and will show an "
+"error until it is restored."
+msgid_plural ""
+"%s charts, dashboards or filters use this semantic view and will show an "
+"error until it is restored."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
 msgid "%s column"
 msgid_plural "%s columns"
 msgstr[0] ""
@@ -566,16 +584,6 @@ msgstr[1] ""
 #, python-format
 msgid "%s min ago"
 msgid_plural "%s min ago"
-msgstr[0] ""
-msgstr[1] ""
-
-#, python-format
-msgid ""
-"%s of the selected items is a semantic view, which cannot be archived: it"
-" will be deleted permanently and cannot be recovered."
-msgid_plural ""
-"%s of the selected items are semantic views, which cannot be archived: "
-"they will be deleted permanently and cannot be recovered."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -788,6 +796,12 @@ msgstr ""
 msgid "0 Selected"
 msgstr ""
 
+msgid "0.5 (more detail)"
+msgstr ""
+
+msgid "1 (default)"
+msgstr ""
+
 msgid "1 calendar day frequency"
 msgstr ""
 
@@ -886,6 +900,9 @@ msgid "1M"
 msgstr ""
 
 msgid "1T"
+msgstr ""
+
+msgid "2 (smoother)"
 msgstr ""
 
 msgid "2 years"
@@ -1134,6 +1151,9 @@ msgid ""
 "library for supported data types."
 msgstr ""
 
+msgid "A download reason is required"
+msgstr ""
+
 msgid ""
 "A filter value carrying a UTC offset is not mirrored: a transform is "
 "evaluated in the database's own time frame, so the mirrored predicate "
@@ -1266,6 +1286,9 @@ msgstr ""
 msgid "A readable URL for your dashboard"
 msgstr ""
 
+msgid "A reason is required to download data."
+msgstr ""
+
 msgid "A reference to the [Time] configuration, taking granularity into account"
 msgstr ""
 
@@ -1289,8 +1312,18 @@ msgid "A saved query with this name already exists"
 msgstr ""
 
 msgid ""
+"A semantic layer cannot be deleted while it contains semantic views. Its "
+"semantic views could not be listed."
+msgstr ""
+
+msgid ""
 "A semantic query filter is invalid. Check its operator and values, then "
 "try again."
+msgstr ""
+
+msgid ""
+"A semantic view with the same name and definition already exists in this "
+"semantic layer. Delete or rename it before restoring this one."
 msgstr ""
 
 msgid ""
@@ -1438,6 +1471,9 @@ msgid "Access"
 msgstr ""
 
 msgid "Access token"
+msgstr ""
+
+msgid "Accessible"
 msgstr ""
 
 msgid "Account"
@@ -1840,9 +1876,6 @@ msgstr ""
 msgid "Affected Datasets"
 msgstr ""
 
-msgid "Affected semantic views"
-msgstr ""
-
 msgid "After"
 msgstr ""
 
@@ -2118,7 +2151,9 @@ msgid ""
 "Also known as a box and whisker plot, this visualization compares the "
 "distributions of a related metric across multiple groups. The box in the "
 "middle emphasizes the mean, median, and inner 2 quartiles. The whiskers "
-"around each box visualize the min, max, range, and outer 2 quartiles."
+"around each box visualize the min, max, range, and outer 2 quartiles. "
+"Switch to the violin style to also show the full shape of each "
+"distribution."
 msgstr ""
 
 msgid "Also overwrite all assets (charts, datasets and databases)"
@@ -2144,6 +2179,16 @@ msgstr ""
 
 #, python-format
 msgid "An alert named \"%(name)s\" already exists"
+msgstr ""
+
+msgid ""
+"An alert or report uses this semantic view. Remove or repoint it before "
+"archiving the view."
+msgstr ""
+
+msgid ""
+"An archived semantic view has the same name and definition. Restore it "
+"from Recently Archived, or delete it permanently."
 msgstr ""
 
 msgid ""
@@ -2703,6 +2748,19 @@ msgstr ""
 msgid "Archive selected dashboards?"
 msgstr ""
 
+#, python-format
+msgid ""
+"Archive the other semantic view, %s? You can restore it from Recently "
+"Archived."
+msgid_plural ""
+"Archive the other semantic views, %s? You can restore them from Recently "
+"Archived."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Archive the other semantic views?"
+msgstr ""
+
 msgid "Archived"
 msgstr ""
 
@@ -2711,8 +2769,10 @@ msgid "Archived %s item(s)"
 msgstr ""
 
 #, python-format
-msgid "Archived %s item(s); permanently deleted %s semantic view(s)"
-msgstr ""
+msgid "Archived %s semantic view"
+msgid_plural "Archived %s semantic views"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Archived by"
 msgstr ""
@@ -2728,6 +2788,12 @@ msgstr ""
 
 #, python-format
 msgid "Archived: %s"
+msgstr ""
+
+msgid ""
+"Archiving is blocked while an alert or report uses a selected semantic "
+"view. Charts and dashboards on archived semantic views show an error "
+"until the views are restored."
 msgstr ""
 
 msgid ""
@@ -3176,7 +3242,16 @@ msgid ""
 "                the axis range. It won't narrow the data's extent."
 msgstr ""
 
+msgid "Box"
+msgstr ""
+
 msgid "Box Plot"
+msgstr ""
+
+msgid ""
+"Box shows quartiles and whiskers. Violin also draws the shape of each "
+"distribution as a smoothed curve, which reveals clusters and multiple "
+"peaks that a box can hide."
 msgstr ""
 
 msgid "Break"
@@ -3415,6 +3490,9 @@ msgid ""
 msgstr ""
 
 msgid "Cannot access the query"
+msgstr ""
+
+msgid "Cannot archive semantic views"
 msgstr ""
 
 #, python-format
@@ -4930,6 +5008,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+"Could not check which charts and dashboards use this semantic view. "
+"Archiving it may make them unavailable."
+msgstr ""
+
+msgid ""
 "Could not check which charts will be removed. Restoring may remove charts"
 " added after this version."
 msgstr ""
@@ -5205,6 +5288,9 @@ msgstr ""
 
 #, python-format
 msgid "Currently rendered: %s"
+msgstr ""
+
+msgid "Curve smoothness"
 msgstr ""
 
 msgid "Custom"
@@ -5660,6 +5746,13 @@ msgid "Databases"
 msgstr ""
 
 msgid "Dataset"
+msgstr ""
+
+#, python-format
+msgid ""
+"Dataset \"%(name)s\" already exists in Recently Archived. Restore it to "
+"use the existing dataset, or delete it permanently before creating a new "
+"dataset with the same name."
 msgstr ""
 
 #, python-format
@@ -6256,12 +6349,6 @@ msgid ""
 "will remain, but they may no longer work."
 msgstr ""
 
-msgid ""
-"Deleting this semantic layer also permanently deletes any semantic views "
-"it contains. This cannot be undone. The affected views could not be "
-"listed."
-msgstr ""
-
 #, python-format
 msgid ""
 "Deletion is blocked by %s dependent assets (%s archived). Remove or "
@@ -6285,6 +6372,9 @@ msgid "Delivery method"
 msgstr ""
 
 msgid "Density"
+msgstr ""
+
+msgid "Density requires numeric values"
 msgstr ""
 
 msgid "Dependencies"
@@ -6547,6 +6637,9 @@ msgstr ""
 msgid "Distribution"
 msgstr ""
 
+msgid "Distribution style"
+msgstr ""
+
 msgid "Divider"
 msgstr ""
 
@@ -6589,6 +6682,9 @@ msgid "Download as Image"
 msgstr ""
 
 msgid "Download is on the way"
+msgstr ""
+
+msgid "Download reason"
 msgstr ""
 
 msgid "Download to CSV"
@@ -6653,6 +6749,11 @@ msgid "Draw split lines for minor y-axis ticks"
 msgstr ""
 
 msgid "Draw split lines for the main value axis ticks."
+msgstr ""
+
+msgid ""
+"Draws a narrow box plot inside each violin to mark the median and "
+"quartiles."
 msgstr ""
 
 msgid "Drill by"
@@ -7656,6 +7757,13 @@ msgid "Export as PDF"
 msgstr ""
 
 msgid "Export cancelled"
+msgstr ""
+
+msgid ""
+"Export cannot re-execute scripts that modify data or schema, opaque "
+"control-flow blocks on any engine, or BigQuery statements that cannot be "
+"fully parsed. Export stored results instead; if unavailable, run a "
+"standalone read-only query to export the data."
 msgstr ""
 
 msgid "Export dashboards?"
@@ -9334,6 +9442,10 @@ msgstr ""
 msgid "Invalid metric object: %(metric)s"
 msgstr ""
 
+#, python-format
+msgid "Invalid metric or column: %(error)s"
+msgstr ""
+
 msgid ""
 "Invalid number format: must be a d3-format specifier or a supported named"
 " format"
@@ -10879,6 +10991,13 @@ msgstr ""
 msgid "Multiplier for hexagon elevation"
 msgstr ""
 
+#, python-format
+msgid ""
+"Multiplies the automatically chosen kernel bandwidth. Higher values give "
+"a smoother curve; lower values follow the data more closely. Must be "
+"between %s and %s."
+msgstr ""
+
 msgid ""
 "Must be a chart editor to overwrite this chart. Save as a new chart "
 "instead."
@@ -11299,6 +11418,10 @@ msgstr ""
 msgid ""
 "No semantic layers are available to you. Ask your administrator to set up"
 " a semantic layer or grant you access to one."
+msgstr ""
+
+#, python-format
+msgid "No semantic views were archived because alerts or reports depend on %s."
 msgstr ""
 
 #, python-format
@@ -14256,13 +14379,22 @@ msgstr ""
 msgid "Search editors"
 msgstr ""
 
+msgid "Search groups"
+msgstr ""
+
 msgid "Search in filters"
 msgstr ""
 
 msgid "Search metrics by key or label"
 msgstr ""
 
+msgid "Search rules"
+msgstr ""
+
 msgid "Search tags"
+msgstr ""
+
+msgid "Search users"
 msgstr ""
 
 msgid "Search viewers"
@@ -14272,6 +14404,18 @@ msgid "Search..."
 msgstr ""
 
 msgid "Searches all text fields: Name, Description, Database & Schema"
+msgstr ""
+
+msgid "Searches first name, last name, username and email"
+msgstr ""
+
+msgid "Searches name, description, group key and clause"
+msgstr ""
+
+msgid "Searches name, label and description"
+msgstr ""
+
+msgid "Searches username, first name, last name and email"
 msgstr ""
 
 msgid "Second"
@@ -14805,10 +14949,16 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "Semantic view"
+msgstr ""
+
 msgid "Semantic view could not be created."
 msgstr ""
 
 msgid "Semantic view could not be deleted."
+msgstr ""
+
+msgid "Semantic view could not be restored."
 msgstr ""
 
 msgid "Semantic view could not be updated."
@@ -14832,6 +14982,9 @@ msgid "Semantic views"
 msgstr ""
 
 msgid "Semantic views cannot enforce guest row-level security rules."
+msgstr ""
+
+msgid "Semantic views in this layer"
 msgstr ""
 
 msgid "Send Failed Reports"
@@ -15179,6 +15332,9 @@ msgid ""
 msgstr ""
 
 msgid "Show info tooltip"
+msgstr ""
+
+msgid "Show inner box"
 msgstr ""
 
 msgid "Show label"
@@ -17025,6 +17181,22 @@ msgid ""
 "limit dropdown."
 msgstr ""
 
+#, python-format
+msgid ""
+"The number of rows displayed is limited to %(rows)d due to memory "
+"constraints."
+msgstr ""
+
+#, python-format
+msgid ""
+"The number of rows displayed is limited to %(rows)d due to memory "
+"constraints. CSV downloads rerun eligible read-only queries up to the "
+"query limit. Scripts with writes, opaque control-flow blocks on any "
+"engine, and BigQuery statements that cannot be fully parsed export only "
+"stored rows, which may remain memory-capped. Without stored results, "
+"their downloads fail."
+msgstr ""
+
 msgid "The number of seconds before expiring the cache"
 msgstr ""
 
@@ -17217,10 +17389,6 @@ msgstr ""
 msgid ""
 "The radius of point features, in the units specified below. The final "
 "rendered size is this value multiplied by Point Radius Scale."
-msgstr ""
-
-#, python-format
-msgid "The remaining %s will be moved to Recently Archived."
 msgstr ""
 
 msgid "The report has been created"
@@ -18590,9 +18758,68 @@ msgstr ""
 msgid "This section contains validation errors"
 msgstr ""
 
+#, python-format
 msgid ""
-"This semantic layer has no dependent semantic views. This cannot be "
-"undone."
+"This semantic layer cannot be deleted because it still contains %s "
+"archived semantic view. Open Recently Archived and delete it permanently "
+"first."
+msgid_plural ""
+"This semantic layer cannot be deleted because it still contains %s "
+"archived semantic views. Open Recently Archived and delete them "
+"permanently first."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid ""
+"This semantic layer cannot be deleted because it still contains %s "
+"semantic view. Delete it first."
+msgid_plural ""
+"This semantic layer cannot be deleted because it still contains %s "
+"semantic views. Delete them first."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "This semantic layer contains no semantic views. This cannot be undone."
+msgstr ""
+
+#, python-format
+msgid ""
+"This semantic layer still contains %(count)s archived semantic view. Open"
+" Recently Archived and delete it permanently before deleting the semantic"
+" layer."
+msgid_plural ""
+"This semantic layer still contains %(count)s archived semantic views. "
+"Open Recently Archived and delete them permanently before deleting the "
+"semantic layer."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid ""
+"This semantic layer still contains %(count)s archived semantic view. Turn"
+" soft delete back on to delete it permanently from Recently Archived "
+"before deleting the semantic layer."
+msgid_plural ""
+"This semantic layer still contains %(count)s archived semantic views. "
+"Turn soft delete back on to delete them permanently from Recently "
+"Archived before deleting the semantic layer."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid ""
+"This semantic layer still contains %(count)s semantic view. Delete it "
+"before deleting the semantic layer."
+msgid_plural ""
+"This semantic layer still contains %(count)s semantic views. Delete them "
+"before deleting the semantic layer."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"This semantic layer still contains semantic views. Delete them before "
+"deleting the semantic layer."
 msgstr ""
 
 msgid ""
@@ -18689,16 +18916,6 @@ msgstr ""
 #, python-format
 msgid "This will abort (stop) the task for all %s subscriber(s)."
 msgstr ""
-
-#, python-format
-msgid ""
-"This will also permanently delete its %s semantic view. This cannot be "
-"undone."
-msgid_plural ""
-"This will also permanently delete its %s semantic views. This cannot be "
-"undone."
-msgstr[0] ""
-msgstr[1] ""
 
 msgid ""
 "This will be applied to the whole table. Arrows (↑ and ↓) will be added "
@@ -20050,6 +20267,12 @@ msgstr ""
 msgid "Views must be a list of objects"
 msgstr ""
 
+msgid "Violin"
+msgstr ""
+
+msgid "Violin style"
+msgstr ""
+
 msgid "Virtual"
 msgstr ""
 
@@ -20573,6 +20796,9 @@ msgid "Which relatives to highlight on hover"
 msgstr ""
 
 msgid "Whisker/outlier options"
+msgstr ""
+
+msgid "Why are you downloading this data?"
 msgstr ""
 
 msgid "Why do I need to create a database?"
@@ -21462,6 +21688,10 @@ msgstr[1] ""
 msgid "cannot be empty"
 msgstr ""
 
+#, python-format
+msgid "cannot exceed %s"
+msgstr ""
+
 msgid "canvases"
 msgstr ""
 
@@ -21633,6 +21863,14 @@ msgid "deckGL"
 msgstr ""
 
 msgid "default"
+msgstr ""
+
+#, python-format
+msgid "density_bandwidth must be a number between %(min)s and %(max)s"
+msgstr ""
+
+#, python-format
+msgid "density_points must be an integer between %(min)s and %(max)s"
 msgstr ""
 
 msgid "descendant"
@@ -21958,6 +22196,10 @@ msgstr ""
 msgid "multi-value type icon"
 msgstr ""
 
+#, python-format
+msgid "must be at least %s"
+msgstr ""
+
 msgid "must have a value"
 msgstr ""
 
@@ -22097,6 +22339,9 @@ msgstr ""
 msgid "query_context is invalid: %(details)s"
 msgstr ""
 
+msgid "query_context is required"
+msgstr ""
+
 msgid "query_context must be a JSON object"
 msgstr ""
 
@@ -22161,6 +22406,9 @@ msgid "seconds"
 msgstr ""
 
 msgid "semantic layer"
+msgstr ""
+
+msgid "semantic view"
 msgstr ""
 
 msgid "send_failed_reports requires retry_on_failure to be enabled"
